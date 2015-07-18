@@ -9,7 +9,7 @@ VS2008 is no longer compatible as it is too outdated and doesn't support new lan
 VS2015 may or may not work at this point. CAMM will likely be upgraded to VS2015 a while after the inevitable Service Pack 1 update that usually fixes lots of immediately noticeable bugs.
 
 ### Xamarin Studio
-You can also build CAMM in Xamarin Studio using "Microsoft .NET" as the project runtime and "Debug|x86" as the project configuration. CAMM is currently not able to build using the Mono runtime to unknown errors.
+You can also build CAMM in Xamarin Studio on Windows using "Microsoft .NET" as the project runtime and "Debug|x86" as the project configuration. CAMM is currently not able to build using the Mono runtime due to unknown errors.
 
 ## Todo
 **TODO:** Populate wiki pages with useful information.
