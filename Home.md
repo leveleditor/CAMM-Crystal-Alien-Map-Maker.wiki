@@ -3,6 +3,10 @@ Welcome to the CAMM (Crystal Alien Map Maker) development wiki!
 
 [![Build status](https://ci.appveyor.com/api/projects/status/irx5hkogp58bdas7?svg=true)](https://ci.appveyor.com/project/leveleditor/camm-crystal-alien-map-maker)
 
+## Todo List
+Check out the Todo List for current priorities and other items that are known but may not have a matching issue created.  
+[https://github.com/leveleditor/CAMM-Crystal-Alien-Map-Maker/projects/1](https://github.com/leveleditor/CAMM-Crystal-Alien-Map-Maker/projects/1)
+
 ## Building the source code
 ### Visual Studio
 You should have Visual Studio 2015 Community _or any newer edition_ to build CAMM from source.  
@@ -19,9 +23,6 @@ Building CAMM with these programs has not been tested, especially in MacOS envir
 CAMM can run on the Mono runtime but is currently not known to build successfully using Mono compilers.  
 
 If you want to add support to build or run CAMM on your OS, feel free to submit a pull request with the necessary changes.
-
-## Todo
-**TODO:** Populate wiki pages with useful information.
 
 ## Wiki
 Please see [http://marsmissionwiki.wikifoundry.com/page/CAMM+(Crystal+Alien+Map+Maker)](http://marsmissionwiki.wikifoundry.com/page/CAMM+(Crystal+Alien+Map+Maker)) for the general wiki.
